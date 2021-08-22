@@ -20,7 +20,7 @@ public class HaveAReadOnlyPropertyModel : IHaveAReadOnlyProperty
             return _Id;
         }
     }
-    private System.Guid _Id;
+    private readonly System.Guid _Id;
         
     public HaveAReadOnlyPropertyModel(System.Guid Id)
     {
