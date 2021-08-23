@@ -1,4 +1,4 @@
-Arrays and some collection types are supported. That means the generator will not attempt to generate classes for collection interfaces referenced by classes that are being generated. In addition, interfaces referenced by the generic arguments for the collection interfaces will get generated classes. The following collections are supported:
+Arrays and some collection types are supported. That means the generator will not attempt to generate classes for collection interfaces referenced by classes that are being generated. In addition, interfaces referenced by the generic arguments for the collection interfaces will get generated classes (for more read [this](https://github.com/CyAScott/MGen/wiki/Nested-Interface-Support)). The following collections are supported:
 
 * `System.Array`
 * `System.Collections.ArrayList`
