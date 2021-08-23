@@ -40,7 +40,7 @@ public class HaveMultipleInterfacesModel : IHaveMultipleInterfaces
     }
     private System.Guid _Id;
         
-    int MGen.Tests.InterfaceSupport.IHaveAGetIntId.Id { get; }
+    int IHaveAGetIntId.Id { get; }
         
     public HaveMultipleInterfacesModel()
     {
