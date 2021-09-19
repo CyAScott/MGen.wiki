@@ -2,7 +2,7 @@ If an interface inherits the `ICloneable` interface then the `object Clone()` me
 
 ```
 [Generate]
-public interface IHaveASimplePorperty : ICloneable
+public interface IHaveASimpleProperty : ICloneable
 {
     Guid Id { get; set; }
 }
@@ -11,7 +11,7 @@ public interface IHaveASimplePorperty : ICloneable
 The generated code will look like:
 
 ```
-public class HaveASimplePorpertyModel : IHaveASimplePorperty
+public class HaveASimplePropertyModel : IHaveASimpleProperty
 {
     public System.Guid Id
     {
@@ -26,14 +26,14 @@ public class HaveASimplePorpertyModel : IHaveASimplePorperty
     }
     private System.Guid _Id;
         
-    public HaveASimplePorpertyModel()
+    public HaveASimplePropertyModel()
     {
     }
         
     /// <summary>
-    /// Creates a copy of HaveASimplePorpertyModel.
+    /// Creates a copy of HaveASimplePropertyModel.
     /// </summary>
-    public HaveASimplePorpertyModel([System.Diagnostics.CodeAnalysis.NotNullAttribute]HaveASimplePorpertyModel clone)
+    public HaveASimplePropertyModel([System.Diagnostics.CodeAnalysis.NotNullAttribute]HaveASimplePropertyModel clone)
     {
         if (clone == null) throw new System.ArgumentNullException("clone");
             
@@ -43,7 +43,7 @@ public class HaveASimplePorpertyModel : IHaveASimplePorperty
     /// <summary>
     /// Creates a new object that is a copy of the current instance.
     /// </summary>
-    public virtual object Clone() => new HaveASimplePorpertyModel(this);
+    public virtual object Clone() => new HaveASimplePropertyModel(this);
         
 }
 ```
